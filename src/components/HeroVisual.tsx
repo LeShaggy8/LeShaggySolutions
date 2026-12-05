@@ -19,7 +19,7 @@ export function HeroVisual() {
           </div>
         </div>
       </div>
-      <div className="mx-auto h-2.5 w-[108%] -translate-x-[3.7%] rounded-b-xl bg-white/20" />
+      <div className="-mx-[2%] h-2.5 rounded-b-xl bg-white/20" />
       <div className="absolute -bottom-6 right-2 w-24 rounded-2xl border border-white/20 bg-navy-deep p-1.5 shadow-xl shadow-black/50 sm:right-0 sm:w-28">
         <div className="aspect-[9/17] rounded-xl bg-white p-2">
           <div className="mx-auto h-1 w-8 rounded bg-black/20" />

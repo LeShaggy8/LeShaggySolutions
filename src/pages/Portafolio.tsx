@@ -27,7 +27,7 @@ export function Portafolio() {
                   {p.tipo && <p className="mt-0.5 text-sm font-medium text-navy">{p.tipo}</p>}
                   {p.descripcion && <p className="mt-2 text-sm text-text/70">{p.descripcion}</p>}
                   {p.url && (
-                    <a href={p.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold underline-offset-4 hover:underline">
+                    <a href={p.url} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex items-center gap-1.5 py-2.5 text-sm font-semibold underline-offset-4 hover:underline">
                       Ver proyecto <ExternalLink size={14} aria-hidden="true" />
                     </a>
                   )}

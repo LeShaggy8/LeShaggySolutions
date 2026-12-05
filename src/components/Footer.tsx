@@ -11,7 +11,7 @@ export function Footer() {
         <ul className="flex flex-wrap gap-5">
           {navegacion.map((item) => (
             <li key={item.href}>
-              <a href={item.href} className="hover:text-turquoise">
+              <a href={item.href} className="inline-block py-2 hover:text-turquoise">
                 {item.nombre}
               </a>
             </li>

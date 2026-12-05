@@ -16,7 +16,7 @@ export function Inicio() {
       <Section tono="oscuro">
         <div className="grid items-center gap-14 md:grid-cols-2">
           <div>
-            <h1 className="text-4xl font-extrabold leading-tight md:text-5xl">{hero.titulo}</h1>
+            <h1 className="text-4xl font-extrabold leading-tight lg:text-5xl">{hero.titulo}</h1>
             <p className="mt-5 max-w-lg text-lg text-white/75">{hero.descripcion}</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button href={hero.botones[0].href}>{hero.botones[0].texto}</Button>
@@ -45,7 +45,7 @@ export function Inicio() {
             )
           })}
         </ul>
-        <a href="/servicios/" className="mt-6 inline-flex items-center gap-2 font-semibold text-navy underline-offset-4 hover:underline">
+        <a href="/servicios/" className="mt-4 inline-flex items-center gap-2 py-2.5 font-semibold text-navy underline-offset-4 hover:underline">
           Ver todos los servicios <ArrowRight size={16} aria-hidden="true" />
         </a>
       </Section>
@@ -74,7 +74,7 @@ export function Inicio() {
                 <h3 className="font-bold">{p.nombre}</h3>
                 {p.descripcion && <p className="mt-1 text-sm text-text/70">{p.descripcion}</p>}
                 {p.url && (
-                  <a href={p.url} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-sm font-semibold underline">
+                  <a href={p.url} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block py-2.5 text-sm font-semibold underline">
                     Ver proyecto
                   </a>
                 )}
@@ -82,7 +82,7 @@ export function Inicio() {
             </li>
           ))}
         </ul>
-        <a href="/portafolio/" className="mt-6 inline-flex items-center gap-2 font-semibold text-navy underline-offset-4 hover:underline">
+        <a href="/portafolio/" className="mt-4 inline-flex items-center gap-2 py-2.5 font-semibold text-navy underline-offset-4 hover:underline">
           Ir al portafolio <ArrowRight size={16} aria-hidden="true" />
         </a>
       </Section>
@@ -90,7 +90,7 @@ export function Inicio() {
       <Section tono="gris">
         <h2 className="text-3xl font-extrabold">Sobre nosotros</h2>
         <p className="mt-4 max-w-2xl text-lg">{presentacion}</p>
-        <a href="/nosotros/" className="mt-6 inline-flex items-center gap-2 font-semibold text-navy underline-offset-4 hover:underline">
+        <a href="/nosotros/" className="mt-4 inline-flex items-center gap-2 py-2.5 font-semibold text-navy underline-offset-4 hover:underline">
           Conócenos <ArrowRight size={16} aria-hidden="true" />
         </a>
       </Section>
