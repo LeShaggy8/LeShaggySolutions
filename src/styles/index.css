@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* Paleta oficial (TECHNICAL_SPEC §3) */
+@theme {
+  --color-navy: #101827;
+  --color-ink: #090d13;
+  --color-turquoise: #20cdbb;
+  --color-mist: #f3f6f8;
+  --color-text: #202b38;
+
+  /* Tipografías: Manrope (títulos) e Inter (texto). Fuentes WOFF2 locales pendientes; por ahora, fallback del sistema. */
+  --font-heading: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-white font-sans text-text antialiased; }
+  h1, h2, h3 { @apply font-heading; }
+  :focus-visible { outline: 2px solid var(--color-turquoise); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+}
